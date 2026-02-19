@@ -5,7 +5,7 @@ public class Autos {
     private String marca;
     private String color;
     private String modelo;
-    private Boolean tipo;
+    private boolean tipo;
 
     public void setMarca(String marca){
 
@@ -25,7 +25,7 @@ public class Autos {
         
     }
 
-        public void setTipo(Boolean tipo){
+        public void setTipo(boolean tipo){
 
         this.tipo = tipo;
         
@@ -35,6 +35,21 @@ public class Autos {
     public String getMarca(){
 
         return this.marca;
+    }
+
+        public String getColor(){
+
+        return this.color;
+    }
+
+        public String getModelo(){
+
+        return this.modelo;
+    }
+
+        public boolean getTipo(){
+
+        return this.tipo;
     }
     
 }
